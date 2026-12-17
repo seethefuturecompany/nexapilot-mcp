@@ -8,6 +8,8 @@ Connect **Claude Desktop**, **Cursor**, **Windsurf**, **Cline**, or any MCP-comp
 - **Interactive no-signup demo:** https://nexapilot.xyz/demo
 - **36-second product tour:** https://youtu.be/bwKtI6iPW1Q
 - **API & Webhook docs:** https://nexapilot.xyz/developers
+- **Free B2B Overdue Invoice Recovery Kit (25 EN/TR WhatsApp & Email Templates + CSV Tracker + n8n Workflow):** https://nexapilot.xyz/templates
+- **40% Recurring Affiliate & White-Label Partner Program:** https://nexapilot.xyz/partners
 
 ---
 
