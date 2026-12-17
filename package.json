@@ -1,0 +1,31 @@
+﻿{
+  "name": "nexapilot-mcp",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) server for NexaPilot — connect Claude Desktop, Cursor, and AI agents directly to your accounts receivable, overdue invoices, payment promises, and payment reconciliation.",
+  "type": "module",
+  "bin": {
+    "nexapilot-mcp": "./server.mjs"
+  },
+  "main": "./server.mjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "nexapilot",
+    "accounts-receivable",
+    "invoicing",
+    "collections",
+    "quickbooks",
+    "xero",
+    "tallyprime",
+    "ai-agent"
+  ],
+  "homepage": "https://nexapilot.xyz/developers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seethefuturecompany/nexapilot-mcp.git"
+  },
+  "license": "MIT"
+}
