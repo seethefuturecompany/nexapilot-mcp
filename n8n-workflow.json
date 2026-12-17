@@ -1,0 +1,61 @@
+{
+  "name": "NexaPilot — Daily Overdue Invoice Summary & Sync",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 9 * * 1-5"
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger",
+      "name": "Weekday 9 AM Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "url": "https://hynulduftdkfukmviljj.supabase.co/functions/v1/api/v1/invoices?status=overdue",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {}
+      },
+      "id": "fetch-overdue",
+      "name": "NexaPilot: Fetch Overdue Invoices",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [500, 300],
+      "notes": "Set HTTP Header Auth credential: Name = Authorization, Value = Bearer np_live_YOUR_API_KEY"
+    },
+    {
+      "parameters": {
+        "jsCode": "const items = $input.first().json.data || [];\nconst total = items.reduce((s, inv) => s + Number(inv.balance_due || inv.amount || 0), 0);\nreturn [{ json: { overdue_count: items.length, total_overdue: total, top_invoices: items.slice(0, 10) } }];"
+      },
+      "id": "summarize-ar",
+      "name": "Summarize Overdue AR",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [760, 300]
+    }
+  ],
+  "connections": {
+    "Weekday 9 AM Trigger": {
+      "main": [[{ "node": "NexaPilot: Fetch Overdue Invoices", "type": "main", "index": 0 }]]
+    },
+    "NexaPilot: Fetch Overdue Invoices": {
+      "main": [[{ "node": "Summarize Overdue AR", "type": "main", "index": 0 }]]
+    }
+  },
+  "active": false,
+  "settings": { "executionOrder": "v1" },
+  "meta": {
+    "templateCredsSetupCompleted": false,
+    "instanceId": "nexapilot-n8n-ar-template"
+  },
+  "tags": ["accounts-receivable", "invoices", "whatsapp", "nexapilot"]
+}
