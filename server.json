@@ -1,7 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "xyz.nexapilot/nexapilot-mcp",
-  "description": "Official zero-dependency Node.js MCP server for NexaPilot automated B2B overdue invoice follow-ups (Email, WhatsApp & SMS), payment-promise tracking, and accounts receivable workflows.",
+  "name": "io.github.seethefuturecompany/nexapilot-mcp",
+  "title": "NexaPilot",
+  "description": "Automated B2B overdue invoice follow-ups (Email, WhatsApp & SMS) and AR workflows via NexaPilot.",
   "repository": {
     "url": "https://github.com/seethefuturecompany/nexapilot-mcp",
     "source": "github"
