@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "xyz.nexapilot/nexapilot-mcp",
+  "description": "Official zero-dependency Node.js MCP server for NexaPilot automated B2B overdue invoice follow-ups (Email, WhatsApp & SMS), payment-promise tracking, and accounts receivable workflows.",
+  "repository": {
+    "url": "https://github.com/seethefuturecompany/nexapilot-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://nexapilot.xyz/developers",
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/seethefuturecompany/nexapilot-mcp:1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "NEXAPILOT_API_KEY",
+          "description": "Scoped NexaPilot workspace Bearer API key (starts with np_live_). Generate in Settings -> Developers.",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "NEXAPILOT_API_BASE",
+          "description": "Optional API base URL override.",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
