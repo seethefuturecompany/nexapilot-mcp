@@ -1,5 +1,7 @@
 ﻿# NexaPilot MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-seethefuturecompany-nexapilot-mcp-b27dcf5c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-seethefuturecompany-nexapilot-mcp-b27dcf5c)
+
 Official **Model Context Protocol (MCP)** server for [NexaPilot](https://nexapilot.xyz) — your 24/7 autonomous AI collections & accounts receivable agent.
 
 Connect **Claude Desktop**, **Cursor**, **Windsurf**, **Cline**, or any MCP-compatible AI assistant directly to your NexaPilot workspace to query overdue invoices, rank collection priorities, log new invoices across 17 currencies, inspect payment promises, and record payments (which automatically stops follow-up reminders).
